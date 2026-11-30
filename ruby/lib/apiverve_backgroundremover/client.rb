@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Backgroundremover::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ url: "https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg", bgColor: "#ffffff" })
+    #   response = client.execute({ url: "http://images.cocodataset.org/val2017/000000039769.jpg", bgColor: "#ffffff" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/backgroundremover?utm_source=ruby&utm_medium=referral&utm_content=readme

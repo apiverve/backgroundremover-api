@@ -36,7 +36,7 @@ client = APIVerve::Backgroundremover::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
 response = client.execute({
-  url: "https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg",
+  url: "http://images.cocodataset.org/val2017/000000039769.jpg",
   bgColor: "#ffffff"
 })
 
@@ -58,7 +58,7 @@ response = client.execute_with_url("https://example.com/image.jpg")
 
 ```ruby
 begin
-  response = client.execute({ url: "https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg", bgColor: "#ffffff" })
+  response = client.execute({ url: "http://images.cocodataset.org/val2017/000000039769.jpg", bgColor: "#ffffff" })
   puts response["data"]
 rescue APIVerve::Backgroundremover::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
