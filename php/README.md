@@ -28,7 +28,7 @@ $client = new Client('YOUR_API_KEY');
 
 // Make a request
 $response = $client->execute([
-    'url' => 'https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg',
+    'url' => 'http://images.cocodataset.org/val2017/000000039769.jpg',
     'bgColor' => '#ffffff'
 ]);
 
@@ -54,7 +54,7 @@ use APIVerve\Backgroundremover\Exceptions\APIException;
 use APIVerve\Backgroundremover\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['url' => 'https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg', 'bgColor' => '#ffffff']);
+    $response = $client->execute(['url' => 'http://images.cocodataset.org/val2017/000000039769.jpg', 'bgColor' => '#ffffff']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
