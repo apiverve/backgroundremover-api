@@ -31,7 +31,7 @@ The Background Remover API provides a simple, reliable way to integrate backgrou
 async function callBackgroundRemoverAPI() {
     try {
         const requestBody = {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg",
+    "url": "http://images.cocodataset.org/val2017/000000039769.jpg",
     "bgColor": "#ffffff"
 };
 
@@ -60,7 +60,7 @@ callBackgroundRemoverAPI();
 curl -X POST "https://api.apiverve.com/v1/backgroundremover" \
   -H "x-api-key: YOUR_API_KEY_HERE" \
   -F "image=@/path/to/your-file"
-# Accepted formats: .jpg, .jpeg, .png, .gif, .webp, .bmp (max 10MB)
+# Accepted formats: .jpg, .jpeg, .png, .gif, .webp, .bmp, .heic (max 10MB)
 ```
 
 **Get your API key:** [https://apiverve.com](https://apiverve.com)

@@ -14,7 +14,7 @@ public class BasicExample {
         try {
             // Request body
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
-        parameters.put(&quot;url&quot;, &quot;https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg&quot;);
+        parameters.put(&quot;url&quot;, &quot;http://images.cocodataset.org/val2017/000000039769.jpg&quot;);
         parameters.put(&quot;bgColor&quot;, &quot;#ffffff&quot;);
 
             // Execute the API request

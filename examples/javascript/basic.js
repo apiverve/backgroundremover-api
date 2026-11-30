@@ -15,7 +15,7 @@ async function callBackgroundRemoverAPI() {
   try {
     // Request body
     const requestBody &#x3D; {
-    &quot;url&quot;: &quot;https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg&quot;,
+    &quot;url&quot;: &quot;http://images.cocodataset.org/val2017/000000039769.jpg&quot;,
     &quot;bgColor&quot;: &quot;#ffffff&quot;
 };
 

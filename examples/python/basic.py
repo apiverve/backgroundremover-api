@@ -19,7 +19,7 @@ def call_backgroundremover_api():
     try:
         # Request body
         request_body &#x3D; {
-    &#x27;url&#x27;: &#x27;https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg&#x27;,
+    &#x27;url&#x27;: &#x27;http://images.cocodataset.org/val2017/000000039769.jpg&#x27;,
     &#x27;bgColor&#x27;: &#x27;#ffffff&#x27;
 }
 

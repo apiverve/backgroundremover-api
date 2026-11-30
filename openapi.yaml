@@ -22,7 +22,7 @@ paths:
       summary: Background Remover
       description: >-
         Remove the background from an uploaded image file (JPG, PNG, GIF, WebP,
-        BMP; max 10MB)
+        BMP, HEIC; max 10MB)
       operationId: backgroundremover
       parameters:
         - name: bgColor
@@ -83,7 +83,7 @@ paths:
                   format: binary
                   description: >-
                     File to upload (accepted: .jpg, .jpeg, .png, .gif, .webp,
-                    .bmp, max 10MB)
+                    .bmp, .heic, max 10MB)
                   x-acceptedTypes:
                     - .jpg
                     - .jpeg
@@ -91,6 +91,7 @@ paths:
                     - .gif
                     - .webp
                     - .bmp
+                    - .heic
                   x-maxSizeMB: 10
 components:
   securitySchemes:
@@ -101,5 +102,5 @@ components:
 security:
   - api_key: []
 sampleRequest:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg
+  url: http://images.cocodataset.org/val2017/000000039769.jpg
   bgColor: '#ffffff'
