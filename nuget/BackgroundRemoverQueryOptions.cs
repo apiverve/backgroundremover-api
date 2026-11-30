@@ -11,7 +11,7 @@ namespace APIVerve.API.BackgroundRemover
     public class BackgroundRemoverQueryOptions
     {
         /// <summary>
-        /// Image file upload (JPG, PNG, GIF, WebP, BMP supported, max 10MB)
+        /// Image file upload (JPG, PNG, GIF, WebP, BMP, HEIC supported, max 10MB)
         /// </summary>
         [JsonProperty("image")]
         public string Image { get; set; }
