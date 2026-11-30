@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/backgroundremover?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [image] (required) - Image file upload (JPG, PNG, GIF, WebP, BMP supported, max 10MB)
+/// * [image] (required) - Image file upload (JPG, PNG, GIF, WebP, BMP, HEIC supported, max 10MB)
 /// * [bgColor] - Optional hex color to fill the background with (e.g. #ffffff). Omit for a transparent background. [format: hexColor]
 class BackgroundremoverClient {
   final String apiKey;
